@@ -1,12 +1,61 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>StudyPro AI</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>StudyPro AI</h1>
-  <p>Bienvenue dans ton assistant scolaire !</p>
+
+  <aside class="sidebar">
+    <h2>📚 StudyPro <span>AI</span></h2>
+
+    <button class="new-chat" onclick="newChat()">
+      + Nouvelle conversation
+    </button>
+
+    <h3>MES MATIÈRES</h3>
+    <button onclick="askSubject('Mathématiques')">📐 Mathématiques</button>
+    <button onclick="askSubject('Physique-Chimie')">⚗️ Physique-Chimie</button>
+    <button onclick="askSubject('Français')">📖 Français</button>
+    <button onclick="askSubject('Arabe')">📝 Arabe</button>
+    <button onclick="askSubject('Anglais')">🌍 Anglais</button>
+    <button onclick="askSubject('Histoire-Géographie')">🌎 Histoire-Géo</button>
+
+    <div class="sidebar-footer">StudyPro AI · 2026</div>
+  </aside>
+
+  <main class="main">
+    <header>
+      <span>Mon espace d'étude</span>
+      <span class="status">● Assistant disponible</span>
+    </header>
+
+    <section class="chat">
+      <div class="welcome" id="welcome">
+        <h1>Bienvenue sur StudyPro AI 👋</h1>
+        <p>Apprends, comprends et réussis tes études avec ton assistant IA.</p>
+      </div>
+
+      <div id="messages" class="messages"></div>
+    </section>
+
+    <form id="chatForm">
+      <input
+        id="messageInput"
+        type="text"
+        placeholder="Pose une question à StudyPro AI..."
+        autocomplete="off"
+        required
+      >
+      <button type="submit" id="sendBtn">Envoyer ➤</button>
+    </form>
+
+    <p class="disclaimer">StudyPro AI peut faire des erreurs. Vérifie les informations importantes.</p>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
