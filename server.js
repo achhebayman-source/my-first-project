@@ -19,16 +19,19 @@ app.post("/api/chat", (req, res) => {
   const answer = `
 Bonjour ! Je suis StudyPro AI 📚
 
-Tu m'as demandé :
-"${message.trim()}"
+Ta question : ${message.trim()}
 
-Je suis actuellement en mode démonstration.
-Mon interface fonctionne, mais mon intelligence artificielle
-n'est pas encore connectée.
+Je fonctionne actuellement en mode démonstration.
 
-Bientôt, je pourrai t'aider avec tes cours de mathématiques,
-physique, français, arabe et anglais !
-  `;
+Je pourrai bientôt t'aider à comprendre :
+- Les mathématiques
+- La physique-chimie
+- Le français
+- L'arabe
+- L'anglais
+
+Merci d'utiliser StudyPro AI !
+`;
 
   res.json({ answer });
 });
@@ -36,3 +39,4 @@ physique, français, arabe et anglais !
 app.listen(port, () => {
   console.log(`StudyPro AI démarre sur le port ${port}`);
 });
+
